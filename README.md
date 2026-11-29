@@ -9,7 +9,7 @@ I localize open-source software into Korean, contribute fixes and docs upstream,
 
 <!-- CONTRIB:START -->
 
-**46 merged PRs across 20 repositories** · Localization 38 · Code 7 · Docs 1
+**47 merged PRs across 20 repositories** · Localization 39 · Code 7 · Docs 1
 
 - **[tldr-pages/tldr](https://github.com/tldr-pages/tldr)** ★64.2k · 6 merged · l10n 6
   - [#25070 mold, llm-models: add Korean translation](https://github.com/tldr-pages/tldr/pull/25070)
@@ -19,7 +19,8 @@ I localize open-source software into Korean, contribute fixes and docs upstream,
   - [#1196 feat(i18n): complete Korean translations](https://github.com/drawdb-io/drawdb/pull/1196)
 - **[vuejs/vitepress](https://github.com/vuejs/vitepress)** ★18.5k · 1 merged · l10n 1
   - [#5561 docs(ko): sync deploy guide with upstream](https://github.com/vuejs/vitepress/pull/5561)
-- **[faker-js/faker](https://github.com/faker-js/faker)** ★15.6k · 1 merged · l10n 1
+- **[faker-js/faker](https://github.com/faker-js/faker)** ★15.6k · 2 merged · l10n 2
+  - [#4263 feat(locale): add food data for ko](https://github.com/faker-js/faker/pull/4263)
   - [#4265 feat(locale): add vehicle data for ko](https://github.com/faker-js/faker/pull/4265)
 - **[DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)** ★9.5k · 2 merged · code 2
   - [#496 test(options): add test cases for multiline parameter](https://github.com/DenverCoder1/readme-typing-svg/pull/496)
