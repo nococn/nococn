@@ -9,7 +9,7 @@ I localize open-source software into Korean, contribute fixes and docs upstream,
 
 <!-- CONTRIB:START -->
 
-**47 merged PRs across 20 repositories** · Localization 39 · Code 7 · Docs 1
+**48 merged PRs across 21 repositories** · Localization 39 · Code 8 · Docs 1
 
 - **[tldr-pages/tldr](https://github.com/tldr-pages/tldr)** ★64.2k · 6 merged · l10n 6
   - [#25070 mold, llm-models: add Korean translation](https://github.com/tldr-pages/tldr/pull/25070)
@@ -36,14 +36,16 @@ I localize open-source software into Korean, contribute fixes and docs upstream,
   - [#156 test: add coverage for utils pipe helpers and parse functions](https://github.com/kyechan99/capsule-render/pull/156)
 - **[stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended)** ★1.7k · 1 merged · l10n 1
   - [#717 feat(core): add standard ISO ko locale alongside kr](https://github.com/stats-organization/github-stats-extended/pull/717)
+- **[harrisiirak/cron-parser](https://github.com/harrisiirak/cron-parser)** ★1.5k · 1 merged · code 1
+  - [#502 fix: skip the later pass of a repeated DST hour in next()](https://github.com/harrisiirak/cron-parser/pull/502)
+
+<details>
+<summary>More repositories (11)</summary>
+
 - **[reactjs/ko.react.dev](https://github.com/reactjs/ko.react.dev)** ★829 · 4 merged · l10n 3 · docs 1
   - [#1592 docs: translate resumeAndPrerenderToNodeStream reference to Korean (#1475)](https://github.com/reactjs/ko.react.dev/pull/1592)
   - [#1588 docs: translate <img> component reference to Korean](https://github.com/reactjs/ko.react.dev/pull/1588)
   - [#1587 docs(blog): translate recent blog index cards to Korean](https://github.com/reactjs/ko.react.dev/pull/1587)
-
-<details>
-<summary>More repositories (10)</summary>
-
 - **[RARgames/4gaBoards](https://github.com/RARgames/4gaBoards)** ★738 · 1 merged · l10n 1
   - [#1164 fix(locales): correct Korean anyMatch translation and add missing singular keys](https://github.com/RARgames/4gaBoards/pull/1164)
 - **[nushell/nushell.github.io](https://github.com/nushell/nushell.github.io)** ★263 · 1 merged · l10n 1
